@@ -1,0 +1,32 @@
+[help]
+header = "🧠 Команды:"
+init = "  startigo init <имя>         — создать проект из шаблона"
+validate = "  startigo validate           — проверить архитектуру проекта"
+list = "  startigo list-modules       — показать доступные модули из modules.toml"
+install = "  startigo install <имя>      — установить модуль по имени"
+install_all = "  startigo install-all        — установить все доступные модули"
+help = "  startigo help               — показать справку"
+
+[init]
+missing_name = "❌ Укажите имя проекта: startigo init my-project"
+start = "🚀 Инициализация проекта \"{name}\" из ветки \"{branch}\""
+folder_exists = "⚠️ Папка уже существует: {name}"
+clone_error = "❌ Ошибка при клонировании: {err}"
+git_cleanup_failed = "⚠️ Не удалось удалить .git: {err}"
+git_cleanup_success = "🧹 Удалена история Git"
+success = "✅ Проект успешно создан: {name}"
+
+[install]
+start = "📦 Установка модуля \"{name}\"..."
+success = "✅ Модуль \"{name}\" установлен"
+error = "❌ Ошибка установки модуля \"{name}\": {err}"
+not_found = "❌ Модуль \"{name}\" не найден в modules.toml"
+skip = "⏩ Модуль уже установлен: {name}"
+
+[list]
+header = "📚 Доступные модули:"
+item = "  🔹 {name}"
+load_error = "❌ Ошибка загрузки modules.toml: {err}"
+
+[config]
+load_error = "❌ Не удалось загрузить config.toml: {err}"

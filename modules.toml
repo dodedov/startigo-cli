@@ -1,0 +1,4 @@
+[[module]]
+name = "core"
+branch = "main"
+target = "modules/core"
